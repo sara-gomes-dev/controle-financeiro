@@ -1,0 +1,14 @@
+{
+    "receitas": [
+        {
+            "valor": 1500.0,
+            "descricao": "Salário"
+        }
+    ],
+    "despesas": [
+        {
+            "valor": 300.0,
+            "descricao": "Alimentação"
+        }
+    ]
+}
