@@ -1,47 +1,94 @@
-# 💰 Sistema de Controle Financeiro em Python
+#  Sistema de Controle Financeiro em Python
 
-## 📌 Sobre o Projeto
-Este projeto é um sistema de controle financeiro desenvolvido em Python, com foco em aprendizado, organização de código e boas práticas.
+##  Sobre o Projeto
 
-O sistema permite registrar receitas, despesas, visualizar o saldo atual e listar movimentações financeiras.
+Este projeto é um **Sistema de Controle Financeiro** desenvolvido em **Python**, com foco em organização de código, boas práticas e persistência de dados.
 
----
+O sistema permite ao usuário registrar **receitas**, **despesas**, visualizar o **saldo atual** e listar todas as movimentações financeiras.
 
-## 🚀 Funcionalidades
-- Adicionar receitas
-- Adicionar despesas
-- Visualizar saldo
-- Listar movimentações
-- Salvamento automático em arquivo JSON
-- Validação de entradas
+Projeto desenvolvido com fins educacionais e para **portfólio profissional**.
 
 ---
 
-## 🗂️ Estrutura do Projeto
+##  Funcionalidades
+
+*  Adicionar receitas
+*  Adicionar despesas
+*  Visualizar saldo atual
+*  Listar movimentações
+*  Salvamento automático em arquivo JSON
+*  Validação de entradas (evita erros de digitação)
+
+---
+
+##  Estrutura do Projeto
+
+```
 controle-financeiro/
-- main.py
-- dados.json
-- sistema/
-  - arquivos.py
-  - financeiro.py
-  - menu.py
+├── main.py
+├── dados.json
+└── sistema/
+    ├── __init__.py
+    ├── arquivos.py
+    ├── financeiro.py
+    └── menu.py
+```
 
 ---
 
-## ▶️ Como Executar
-No terminal:
+##  Tecnologias Utilizadas
 
+* Python 3
+* JSON (persistência de dados)
+* Programação modular
+
+---
+
+##  Como Executar o Projeto
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/sara-gomes-dev/controle-financeiro.git
+```
+
+2. Acesse a pasta do projeto:
+
+```bash
+cd controle-financeiro
+```
+
+3. Execute o sistema:
+
+```bash
 python3 main.py
+```
 
 ---
 
-## 👩‍💻 Autora
-Sara Gomes  
-LinkedIn: https://www.linkedin.com/in/sara-gomes-6723b82b7  
-GitHub: https://github.com/sara-gomes-dev  
-Email: saracristinagomesbrito@gmail.com
+##  Exemplo de Uso
+
+```
+=== CONTROLE FINANCEIRO ===
+1 - Adicionar Receita
+2 - Adicionar Despesa
+3 - Ver Saldo
+4 - Listar Movimentações
+0 - Sair
+```
 
 ---
 
-📌 Projeto em constante evolução.
+##  Autora
+
+**Sara Gomes**
+
+*  LinkedIn: [https://www.linkedin.com/in/sara-gomes-6723b82b7](https://www.linkedin.com/in/sara-gomes-6723b82b7)
+*  GitHub: [https://github.com/sara-gomes-dev](https://github.com/sara-gomes-dev)
+*  Email: [saracristinagomesbrito@gmail.com](mailto:saracristinagomesbrito@gmail.com)
+
+---
+
+⭐ Se você gostou do projeto, deixe uma estrela no repositório!
+
 
